@@ -4,7 +4,6 @@
 
 Ui/Ux Designer: Abdul Ghaniyy Albar - @gak_ngotaxx
 Frontend Developer: Muhammad Dafa Adiwinata - @adzzz_21
-
 Kelas : XI - RPL  
 Proyek : Website Landing Page PPLG 2 Official - SMK Informatika CBI
 Sekolah: SMK Bina Informatika - Bintaro
